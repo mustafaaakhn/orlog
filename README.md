@@ -1,50 +1,49 @@
-# ORLOG
 
-A browser based recreation of Orlog, the dice game from Assassin's Creed Valhalla.
+<h1 align="center">ORLOG</h1>
 
-## How it started
+<p align="center">
+  A little argument between roommates turned into a browser game.
+</p>
 
-Whenever I played Orlog in Assassin's Creed Valhalla, my roommate would sit next to me and question almost every move I made.
 
-"Don't do that."
-"Keep that dice."
-"That's a terrible decision."
+<p align="center">
+  <a href="https://www.orlog.games/">
+    <img src="https://img.shields.io/badge/PLAY%20ORLOG-FB923C?style=for-the-badge" width="280" alt="Play Orlog" />
+  </a>
+</p>
 
-Eventually, I thought: why not build a version where we can actually play against each other and see who's right?
 
-That's how this project started. What began as a friendly disagreement turned into a fully playable browser game with 3D dice, an AI opponent, and online multiplayer.
+## The story behind it
 
-## Play Now
+While I was playing Assassin's Creed Valhalla, my roommate would often watch me play Orlog and disagree with pretty much every decision I made. He always thought he had a better strategy.
 
-[**PLAY ORLOG IN YOUR BROWSER**](https://www.orlog.games/)
+So I thought, why not build a version where we can play against each other and finally figure out who's actually better?
 
-No downloads or installation required.
+What started as a simple idea eventually turned into a complete browser game.
 
-## Game Modes
+## Ways to play
 
-- **Singleplayer:** Play against a computer controlled opponent.
-- **Local Multiplayer:** Challenge a friend on the same device.
-- **Online Multiplayer:** Create a room, share the code, and play with a friend from anywhere.
+| Game Mode | Description |
+| :--- | :--- |
+| **Singleplayer** | Play against the computer whenever you feel like it. |
+| **Local Multiplayer** | Sit next to a friend and play on the same computer. |
+| **Online Multiplayer** | Create a room, share the code, and play together from anywhere. |
 
-## Features
+No downloads or accounts needed. Just open the game and start playing.
 
-- Physics based 3D dice
-- 20 different God Favors
-- Gameplay driven animations and sound effects
-- Real time online multiplayer
-- Room based matchmaking
-- Keyboard controls and reduced motion support
-- Customizable music and sound settings
-- Four languages: English, Turkish, French, and German
+## What's in the game?
 
-## Behind the Game
+* 3D dice with realistic physics
+* 20 different God Favors
+* Gameplay animations
+* Customizable music and sound settings
+* Keyboard controls and reduced motion support
+* English, Turkish, French and German language options
 
-The game uses WebGL 2 for 3D rendering and Socket.IO for real time multiplayer. It is deployed on Cloudflare Workers, with Durable Objects managing online game rooms.
+## A little about the technical side
+
+I used WebGL 2 for 3D rendering, Socket.IO for real time multiplayer, and Cloudflare Workers with Durable Objects to manage online game rooms.
 
 ## Credits
 
-Inspired by Orlog from Assassin's Creed Valhalla.
-
-The [sansarc/orlog](https://github.com/sansarc/orlog) project was also used as a reference for the game rules.
-
-This is an independent, unofficial fan made project and is not affiliated with or endorsed by Ubisoft.
+This is an unofficial fan project and is not affiliated with or endorsed by Ubisoft.
