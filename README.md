@@ -40,9 +40,13 @@ No downloads or accounts needed. Just open the game and start playing.
 * Keyboard controls and reduced motion support
 * English, Turkish, French and German language options
 
-## A little about the technical side
+## How online multiplayer works
 
-I used WebGL 2 for 3D rendering, Socket.IO for real time multiplayer, and Cloudflare Workers with Durable Objects to manage online game rooms.
+One player creates a room and shares its code with a friend.
+Socket.IO keeps both browsers in sync during the game. Cloudflare
+Workers and Durable Objects manage the online rooms.
+
+The browser renders the 3D dice with WebGL 2.
 
 ## Credits
 
