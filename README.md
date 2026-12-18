@@ -12,6 +12,10 @@
   </a>
 </p>
 
+<p align="center">
+  <sub>562 unique players in the first week · Thank you, everyone!</sub>
+</p>
+
 
 ## The story behind it
 
